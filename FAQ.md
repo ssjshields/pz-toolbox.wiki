@@ -1,5 +1,3 @@
-<br>
-
 ### Is backing up saves considered *cheating*?
 From a moral standpoint, yes. Any form of rolling back can be viewed as "cheating" the game. To each their own.
 
