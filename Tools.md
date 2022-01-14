@@ -12,6 +12,15 @@ There are several documented methods which claim that mismatches can be fixed by
 
 Types of connection errors include but are not limited to: Mismatch, file/ mod not found on client/ server, Workshop item is different than what is on server, etc.
 
+<br>
+
+# Repair PZ Mods / Server-side
+
+For hosts:
+
+
+<br>
+
 # Expanded Dedicated Server Hosting
 
 WIP SECTION
