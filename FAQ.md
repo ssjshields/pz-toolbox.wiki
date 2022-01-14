@@ -14,4 +14,4 @@ Yes and no. Ideally you would use the feature set provided in your dashboard, ma
 <br>
 
 ### How can I uninstall?
-Simply delete the `.bat` files which you extracted.
+Simply delete the files which you extracted.
