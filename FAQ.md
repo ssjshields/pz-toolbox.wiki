@@ -1,4 +1,4 @@
-### Is this *safe* to use?
+### Are these *safe* to use?
 These scripts are all 100% safe to use and the code they're executing can be viewed using any text editor.
 
 <br>
