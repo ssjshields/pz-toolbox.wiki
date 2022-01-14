@@ -1,10 +1,10 @@
-### Is backing up saves considered *cheating*?
-From a moral standpoint, yes. Any form of rolling back can be viewed as "cheating" the game. To each their own.
+### Is this *safe* to use?
+These scripts are all 100% safe to use and the code they're executing can be viewed using any text editor.
 
 <br>
 
-### Is this *safe* to use?
-These scripts are all 100% safe to use and the code they're executing can be viewed using any text editor.
+### Is backing up saves considered *cheating*?
+From a moral standpoint, yes. Any form of rolling back can be viewed as "cheating" the game. To each their own.
 
 <br>
 
