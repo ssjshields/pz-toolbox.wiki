@@ -1,4 +1,4 @@
-# Repair PZ Mods - Client-side
+# Repair PZ Mods / Client-side
 
 <b>For players:</b>
 
@@ -10,4 +10,6 @@ Mod mismatches occur for _several reasons_, the most common being the server you
 
 There are several documented methods which claim that mismatches can be fixed by doing XYZ- This script does all of that with minimal input and doesn't make you restart Steam, re-download or verify unnecessary files.
 
-Dedicated servers typically grab updates each time they are launched. They also cannot update while they're live, much like the game itself cannot update while it is running. Servers should restart at regular intervals to avoid mismatches.
+Types of connection errors include but are not limited to: Mismatch, file/ mod not found on client/ server, Workshop item is different than what is on server, etc.
+
+
