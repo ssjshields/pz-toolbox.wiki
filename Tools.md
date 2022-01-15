@@ -16,6 +16,8 @@ Types of connection errors include but are not limited to: Mismatch, file/ mod n
 
 # Repair PZ Mods / Server-side
 
+WIP SECTION
+
 For hosts:
 
 
