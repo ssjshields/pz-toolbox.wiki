@@ -1,17 +1,17 @@
-### Are these *safe* to use?
+## Are these *safe* to use?
 These scripts are all 100% safe to use and the code they're executing can be viewed using any text editor.
 
 <br>
 
-### Is backing up saves considered *cheating*?
+## Is backing up saves considered *cheating*?
 From a moral standpoint, yes. Any form of rolling back can be viewed as "cheating" the game. To each their own.
 
 <br>
 
-### Will these tools work with servers from a hosting provider?
+## Will these tools work with servers from a hosting provider?
 Yes and no. Ideally you would use the feature set provided in your dashboard, many sites offer automated backups & restarts, scheduled messages, and script execution- but you pay by the slot most of the time.
 
 <br>
 
-### How can I uninstall?
+## How can I uninstall?
 Simply delete the files which you extracted.
