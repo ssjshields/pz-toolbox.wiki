@@ -15,8 +15,9 @@ Servers also cannot update while they're live, much like the game itself cannot 
 
 <br>
 
-# Installation and use (will be condensed into respective categories)
+# Installation and use 
 
+(will be condensed into respective categories)
 ### Repair PZ Mods / Client-side
 Unzip `Project Zomboid - Repair Client Mods.bat` from the archive into your <b>"\Steam\"</b> directory and run the `.bat`. Repair logs are stored in <b>"\Steam\logs\pz_*.txt"</b>.
 
