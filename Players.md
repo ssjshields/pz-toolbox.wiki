@@ -28,5 +28,3 @@ This is a simple script I created that can be ran from anywhere that opens the <
 
 ## Installation
 Unzip `Project Zomboid - Fetch Logs.bat` from the archive anywhere on your system and run the `.bat`.
-
-#
