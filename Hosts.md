@@ -1,7 +1,3 @@
-<br>
-
-For hosts:
-
 # Repair PZ Mods / Server-side
 
 WIP SECTION
