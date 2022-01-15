@@ -1,4 +1,4 @@
-# Project Zomboid Multiplayer Explained
+# Multiplayer Explained
 
 ## Expectations
 Due to the release of multiplayer the game has seen an influx of users of all different backgrounds, in many cases this is the first time some are using the Steam Workshop. That being said, Workshop pages notoriously have queue issues with multiple titles, let alone a game that has seen this many new and returning users. What this means is that clients don't always grab the latest addon updates when you would expect them to.
