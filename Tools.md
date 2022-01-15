@@ -12,7 +12,7 @@ There are several documented methods which claim that mismatches can be fixed by
 
 Types of connection errors include but are not limited to: Mismatch, file/ mod not found on client/ server, Workshop item is different than what is on server, etc.
 
-### Installation
+## Installation
 Unzip `Project Zomboid - Repair Client Mods.bat` from the archive into your <b>"\Steam\"</b> directory and run the `.bat`. Repair logs are stored in <b>"\Steam\logs\pz_*.txt"</b>.
 
 <br>
@@ -22,10 +22,6 @@ ONLY SUPPORTS MISMATCHING MODS CURRENTLY
 PLEASE SUPPLY YOUR VARIOUS FAILED TO CONNECT ERRORS SO I MAY ADD MORE FUNCTIONALITY TO THIS TOOLSET
 
 #
-
-
-
-
 
 <br>
 
