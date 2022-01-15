@@ -24,12 +24,11 @@ PLEASE SUPPLY YOUR VARIOUS FAILED TO CONNECT ERRORS SO I MAY ADD MORE FUNCTIONAL
 
 <br>
 
+For hosts:
+
 # Repair PZ Mods / Server-side
 
 WIP SECTION
-
-For hosts:
-
 
 <br>
 
