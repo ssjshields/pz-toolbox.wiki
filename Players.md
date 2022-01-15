@@ -24,6 +24,9 @@ PLEASE SUPPLY YOUR VARIOUS FAILED TO CONNECT ERRORS SO I MAY ADD MORE FUNCTIONAL
 <br>
 
 # Fetch Logs
+This is a simple script I created that can be ran from anywhere that opens the <b>"C:\Users\%username%\Zomboid\Logs"</b> directory. It's useful for those who aren't sure where their logs are located, or those wanting a quicker way to access them.
+
+## Installation
 Unzip `Project Zomboid - Fetch Logs.bat` from the archive anywhere on your system and run the `.bat`.
 
 #
