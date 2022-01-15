@@ -21,3 +21,5 @@ For hosts:
 • Schedule custom messages and restarts - (WIP, not included currently)
 
 Dedicated servers typically grab updates each time they are launched. They also cannot update while they're live, much like the game itself cannot update while it is running. Servers should restart at regular intervals to avoid mismatches.
+
+## Installation
