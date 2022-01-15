@@ -1,4 +1,4 @@
-# Repair PZ Mods / Client-side
+# Repair Mods / Client-side
 
 <b>For players:</b>
 
