@@ -14,13 +14,3 @@ While hosting a server and or attempting to play on one, once you start adding *
 Servers also cannot update while they're live, much like the game itself cannot update while it is running. These are all things that should be considered when playing multiplayer.
 
 <br>
-
-# Installation and use 
-
-(will be condensed into respective categories)
-
-
-### Fetch Logs
-Unzip `Project Zomboid - Fetch Logs.bat` from the archive anywhere on your system and run the `.bat`.
-
-#
