@@ -1,6 +1,6 @@
-# Repair Mods / Client-side
-
 <b>For players:</b>
+
+# Repair Mods / Client-side
 
 ![mod-mismatch-example](https://i.ibb.co/4MrjnP1/mismatchexample-S.png)
 
