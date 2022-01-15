@@ -1,4 +1,4 @@
-# Repair PZ Mods / Server-side
+# Repair Mods / Server-side
 
 WIP SECTION
 
