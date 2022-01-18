@@ -1,7 +1,6 @@
 Designed for Windows and Project Zomboid dedicated servers, but these functions could be migrated to other platforms.
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/W7W15DHAZ)
-
 <br>
 
 # Multiplayer expectations
