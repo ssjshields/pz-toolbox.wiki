@@ -23,4 +23,6 @@ However, you could also completely remove a mod that is causing you issues by ma
 # Fetch Logs
 This is a simple script I wrote that can be ran from anywhere that opens the <b>"C:\Users\%username%\Zomboid\Logs"</b> directory. It's useful for those who aren't sure where their logs are located, or users wanting a quicker way to access them.
 
+#
+
 Unzip `Project Zomboid - Fetch Logs.bat` from the archive anywhere on your system and run the `.bat`.
