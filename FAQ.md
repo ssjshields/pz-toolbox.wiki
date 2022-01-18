@@ -12,7 +12,7 @@ From a moral standpoint, yes. Any form of rolling back can be viewed as "cheatin
 
 <br>
 
-# Are these compatible with servers from a hosting provider?
+# Are the dedicated server files compatible with servers from a hosting provider?
 Yes and no. Ideally you would use the feature set provided in your dashboard, many sites offer automated backups & restarts, scheduled messages, and script execution- but you pay by the slot most of the time.
 
 <br>
