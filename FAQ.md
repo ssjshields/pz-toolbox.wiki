@@ -1,7 +1,5 @@
 Designed for Windows and local dedicated servers, these simple functions could easily be migrated to other platforms.
 
-# Toolbox
-
 <br>
 
 ## Are these *safe* to use?
