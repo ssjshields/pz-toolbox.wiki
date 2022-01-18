@@ -1,8 +1,7 @@
 Designed for Windows and Project Zomboid dedicated servers, but these functions could be migrated to other platforms.
 
-Thank you for your interest in these utilities. 
 
-Please consider sponsoring this project if you found it useful.
+
 <br>
 
 # Multiplayer expectations
