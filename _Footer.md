@@ -8,3 +8,5 @@ Servers also cannot update while they're live, much like the game itself cannot 
 <br>
 
 Designed for Windows and Project Zomboid dedicated servers, but these functions could be migrated to other platforms.
+
+<br>
