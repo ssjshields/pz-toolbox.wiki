@@ -3,7 +3,7 @@ Due to the release of multiplayer the game has seen an influx of users from all 
 
 Once a server reaches a certain amount of mods, it is going to need to reboot at more frequent intervals to offset the chance of those addons updating and locking players out. Hosts should configure their servers to reboot every few hours to receive the latest updates.
 
-Servers also cannot update while they're live, much like the game itself cannot update while it is running. These are all things that should be considered when playing multiplayer.
+Servers also cannot update while they're live, much like the game itself cannot update while it is running. These are all things that should be taken into consideration when playing multiplayer.
 
 <br>
 
