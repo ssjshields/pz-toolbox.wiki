@@ -5,5 +5,4 @@ While hosting a server and or attempting to play on one, once you start adding *
 
 Servers also cannot update while they're live, much like the game itself cannot update while it is running. These are all things that should be considered when playing multiplayer.
 
-# About PZ Toolbox
-Designed for Windows and Project Zomboid dedicated servers, however these basic functions could be migrated to other platforms very easily.
+<br>
