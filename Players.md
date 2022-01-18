@@ -8,8 +8,6 @@ Mod mismatches occur for _several reasons_, the most common being the server you
 
 There are several documented methods which claim that mismatches can be fixed by doing XYZ- This script does all of that with minimal input and doesn't make you restart Steam, re-download or verify unnecessary files.
 
-This script could also be used to completely remove a mod that is causing you issues, by manually entering the mod ID.
-
 Types of connection errors include but are not limited to: Mismatch, file/ mod not found on client/ server, Workshop item is different than what is on server, etc.
 
 #
@@ -18,9 +16,7 @@ Unzip `Project Zomboid - Repair Client Mods.bat` from the archive into your <b>"
 
 <br>
 
-ONLY SUPPORTS MISMATCHING MODS CURRENTLY
-
-PLEASE SUPPLY YOUR VARIOUS FAILED TO CONNECT ERRORS SO I MAY ADD MORE FUNCTIONALITY TO THIS TOOLSET
+If your mod doesn't generate a Fail ID inside the Debug logs, this script will not automatically detect it as a failing mod. It is currently impossible for me to hook into errors such as "file not found". However, this script could also be used to completely remove a mod that is causing you issues, by manually entering the mod ID.
 
 <br>
 
