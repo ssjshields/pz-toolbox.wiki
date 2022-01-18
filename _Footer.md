@@ -6,4 +6,5 @@ Once a server reaches a certain amount of mods, it is going to need to reboot at
 Servers also cannot update while they're live, much like the game itself cannot update while it is running. These are all things that should be taken into consideration when playing multiplayer.
 
 Don't forget to support your favorite Project Zomboid content creators.
+
 <br>
