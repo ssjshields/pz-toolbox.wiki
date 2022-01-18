@@ -20,7 +20,7 @@ Yes and no. Ideally you would use the feature set provided in your dashboard, ma
 # Why would I use these over validating files?
 Validating the integrity of the game will not always fix corrupt/ failing mods. Similarly restarting Steam will not always kickstart Workshop downloads. Users who have manually modified certain assets of the game may find that repairing the entire installation is not necessarily ideal when only a select few files are causing issues.
 
-There are also some cases where Steam will not properly remove old files when subscribing.
+There are also some cases where Steam will not properly remove old files when subscribing, both client and server side.
 
 <br>
 
