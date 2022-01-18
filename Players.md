@@ -16,7 +16,9 @@ Unzip `Project Zomboid - Repair Client Mods.bat` from the archive into your <b>"
 
 <br>
 
-If your mod doesn't generate a Fail ID inside the Debug logs, this script will not automatically detect it as a failing mod. It is currently impossible for me to hook into errors such as "file not found", as they don't actually generate anything in those logs. However, you could also completely remove a mod that is causing you issues by manually entering the mod ID.
+If your mod doesn't generate a Fail ID inside the Debug logs, this script will not automatically detect it as a failing mod. It is currently impossible for me to hook into errors such as "file not found", as they don't actually generate anything in those logs.
+
+However, you could also completely remove a mod that is causing you issues by manually entering the mod ID.
 
 <br>
 
