@@ -4,7 +4,7 @@ Thank you for your interest in these utilities.
 
 Please consider sponsoring this project if you found it useful.
 
-<br>
+
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/W7W15DHAZ)
 
