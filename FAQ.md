@@ -17,5 +17,11 @@ Yes and no. Ideally you would use the feature set provided in your dashboard, ma
 
 <br>
 
+
+# Why would I use these over validating game files?
+Validating the integrity of the game will not always fix corrupt/ failing mods. Users who have manually modified certain assets of the game may find that repairing files is not necessarily ideal when only a select few files are causing issues.
+
+<br>
+
 # How can I uninstall?
 Simply delete the files which you extracted.
