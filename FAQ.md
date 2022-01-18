@@ -24,5 +24,5 @@ There are also some cases where Steam will not properly remove old files when su
 
 <br>
 
-# How can I uninstall?
+# How can I uninstall these?
 Simply delete the files which you extracted.
