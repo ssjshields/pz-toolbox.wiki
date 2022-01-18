@@ -2,7 +2,7 @@ Designed for Windows and local dedicated servers, these simple functions could e
 
 <br>
 
-## Are these *safe* to use?
+# Are these *safe* to use?
 These scripts are all 100% safe to use and the code they're executing can be viewed using any text editor.
 
 <br>
