@@ -8,4 +8,3 @@ Servers also cannot update while they're live, much like the game itself cannot 
 Don't forget to support your favorite Project Zomboid content creators.
 
 <br>
-
