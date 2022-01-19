@@ -1,5 +1,5 @@
 # Fetch Logs
-This is a simple script I wrote that can be ran from anywhere that opens the <b>"C:\Users\%username%\Zomboid\Logs"</b> directory. It's useful for those who aren't sure where their logs are located, or users wanting a quicker way to access them.
+Can be ran from anywhere, opens the <b>"C:\Users\%username%\Zomboid\Logs"</b> directory. It's useful for those who aren't sure where their logs are located, or users wanting a quicker way to access them.
 
 #
 
