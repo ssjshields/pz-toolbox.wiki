@@ -1,5 +1,5 @@
 # Fetch Logs
-Can be ran from anywhere, opens the <b>"C:\Users\%username%\Zomboid\Logs"</b> directory, and https://filebin.net/. Particularly useful for those who aren't sure where their logs are located, or users wanting a quicker way to access them.
+Can be ran from anywhere, opens the <b>"C:\Users\\%username%\Zomboid\Logs"</b> directory, and https://filebin.net/. Particularly useful for those who aren't sure where their logs are located, or users wanting a quicker way to access them.
 
 #
 
