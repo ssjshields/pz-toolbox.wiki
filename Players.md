@@ -12,7 +12,7 @@ There are several documented methods which claim that mismatches can be fixed by
 
 Unzip `Project Zomboid - Repair Client Mods.bat` from the archive into your <b>"\Steam\"</b> directory and run the `.bat`. Repair logs are stored in <b>"\Steam\logs\pz_*.txt"</b>.
 
-If your mod doesn't generate a Fail ID inside the Debug logs, this script will not automatically detect it as a failing mod. It is currently impossible for me to hook into errors such as "file not found", as only generalized logs are created.
+If the mod doesn't generate a "Fail ID" inside the Debug logs, this script will not automatically detect it as a failing mod. It is currently impossible to detect errors such as "file not found", as it appears only generalized logs are created.
 
 Types of connection errors include but are not limited to: Mismatch, file/ mod not found on client/ server, Workshop item is different than what is on server, etc.
 
