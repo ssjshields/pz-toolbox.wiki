@@ -1,5 +1,5 @@
 # Fetch Logs
-Can be ran from anywhere, opens the <b>"C:\Users\\%username%\Zomboid\Logs"</b> directory and https://filebin.net/. Displays the filenames for the most recent logs. Particularly useful for those who aren't sure where their logs are located, or users wanting a quicker way to access them.
+Can be ran from anywhere, opens the <b>"C:\Users\\%username%\Zomboid\Logs"</b> directory and https://filebin.net/. Displays filenames of the most recent debug logs. Particularly useful for those who aren't sure where their logs are located, or users wanting a quicker way to access them.
 
 #
 
